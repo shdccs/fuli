@@ -20,4 +20,14 @@
 | Munito AI | DeepSeek 每天 100 万、其他模型各 400 万 Token | 官方未写死 | 免绑卡须验手机号，高峰可能 429/503 |
 | Perplexity 编排器 | 桌面/CLI 切 DeepSeek/Ergo 编排器不计费 | 2027-01-31 | 派活给别的模型照扣 |
 
+## Telegram 搜索机器人
+
+🔍快搜：Telegram必备的中文搜索引擎，帮你轻松找到有趣的群组/频道、视频、音乐👉 t.me/kuai?start=a_3KZK8PJ
+
+🔍蚂蚁搜索，Telegram 必备搜索引擎，轻松找群组、频道、视频、音乐 👉 https://t.me/myss?start=u_8VpUaW
+
+🔍极速极搜Telegram必备的搜索引擎，帮你轻松找到想要的群组、频道、视频、音乐👉 https://t.me/jsjs?start=refBA3DB644
+
+soso搜搜 https://t.me/soso?start=a_7799401384
+
 网站会定期进行搜刮更新，最新状态以 https://fuli.jazydxs.cc/ 为准。
