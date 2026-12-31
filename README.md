@@ -54,7 +54,7 @@
 
 ## Telegram 搜索机器人
 
-🔍快搜：Telegram必备的中文搜索引擎，帮你轻松找到有趣的群组/频道、视频、音乐👉 t.me/kuai?start=a_3KZK8PJ
+🔍快搜：Telegram必备的中文搜索引擎，帮你轻松找到有趣的群组/频道、视频、音乐👉 https://t.me/kuai?start=a_3KZK8PJ
 
 🔍蚂蚁搜索，Telegram 必备搜索引擎，轻松找群组、频道、视频、音乐 👉 https://t.me/myss?start=u_8VpUaW
 
