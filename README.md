@@ -58,4 +58,12 @@
 
 soso搜搜 https://t.me/soso?start=a_7799401384
 
+## 工具
+
+### Free Proxy 多 IP 版（指纹浏览器）
+
+- 用途：一台海外 VPS 同时开多个独立出口 IP，每个指纹浏览器窗口一个端口一个 IP（9528、9529……），节点来自 VPNGate 免费池，槽位 IP 粘性、互不重复
+- 原项目：https://github.com/MasterAlanLab/free-proxy
+- 坑：必须有支持 TUN 的海外 Linux VPS；免费节点数量有限、会波动，不是真无限，重要账号慎用；开启外网访问前必须先设代理用户名和密码
+
 网站会定期进行搜刮更新，最新状态以 https://fuli.jazydxs.cc/ 为准。
