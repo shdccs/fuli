@@ -10,13 +10,7 @@
 
 👉 X：https://x.com/shshajs85
 
-## 当前可领（核实于 2027-01-01）
-
-### Sybil
-
-- 额度：上百开源模型网页+API 全免费
-- 截止：2027-01-02 01:00（北京时间）
-- 坑：免费期请求可能被留存，敏感内容别放
+## 当前可领（核实于 2027-01-02）
 
 ### Devin
 
@@ -26,9 +20,9 @@
 
 ### RecoveryFox × WonderFox
 
-- 额度：DVD Ripper Pro、Photo Watermark 各 1 年授权
+- 额度：RecoveryFox AI（原价 $89.95/年）、DVD Ripper Pro（原价 $29.95/年）、Photo Watermark 各 1 年授权，填邮箱领码、不用绑卡
 - 截止：2027-01-04 前激活
-- 坑：过期未激活作废
+- 坑：仅 Windows 版、不含技术支持，领码后须在截止前激活，过期未激活作废，别点成付费终身版
 
 ### Adaption
 
